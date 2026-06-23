@@ -115,12 +115,12 @@ Example: maxOfThree(17, 4, 9) should return 17.
 
 Complete the exercise in the space below:
 */
-
+ 
 function maxOfThree (a, b, c){
-    if (a > b && a> c){
+    if (a >= b && a >= c){
         return a
     }
-    else if (b > a && b > c){
+    else if (b >= a && b >= c){
         return b
     }
     else {
@@ -169,11 +169,11 @@ function convertTemperature(temp, scale){
     
     if (scale === "C"){
         
-        convertTemperature = temp*1.8 
+        convertTemperature = (temp*1.8)+32
         return  `${convertTemperature} (Fahrenheit)`
     }
     else if (scale === "F") {
-        convertTemperature = (temp*1.8)+32
+        convertTemperature = (5/9)*(temp-32)
         return  `${convertTemperature} (Celsius)`
     }
     else {
